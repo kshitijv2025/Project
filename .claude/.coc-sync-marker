@@ -1,0 +1,26 @@
+# COC Sync Marker — kailash-coc-claude-py
+timestamp: 2026-04-23T01:04:52.497Z
+source: loom/.claude
+variant: py
+clis: ["claude"]
+stats:
+  updated: 3
+  created: 2
+  unchanged: 684
+  composed: 170
+  preserved: 2
+  baselines_emitted:
+    cc: 0
+    codex: 0
+    gemini: 0
+  cli_artifacts:
+    codex:
+      prompts: 0
+      skills: 0
+    gemini:
+      commands: 0
+      skills: 0
+      agents: 0
+  mcp_guard:
+    policies_populated: false
+    predicates_extracted: 0
